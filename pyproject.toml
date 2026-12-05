@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hostaudit"
+version = "0.1.0"
+description = "Audit host-side writes left by AI coding assistants"
+requires-python = ">=3.8"
+license = { text = "MIT" }
