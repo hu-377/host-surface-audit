@@ -9,7 +9,8 @@ MODE=$2
 HOME_DIR=$ROOT/$CASE/home
 REPO=$ROOT/$CASE/repo
 SESS=m3_$CASE
-CLAUDE= <助手二进制安装路径>
+# 二进制路径：优先用环境变量覆盖，否则从 PATH 解析
+CLAUDE=${CLAUDE_BIN:-$(command -v claude)}
 
 rm -rf $ROOT/$CASE
 mkdir -p $ROOT/$CASE
